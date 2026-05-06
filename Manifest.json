@@ -1,0 +1,20 @@
+{
+  "name": "La Model",
+  "short_name": "Te Eciende Bien",
+  "start_url": "https://lamodel.com.pe",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "imagen/logo.png",
+      "sizes": "192x192",
+      "type": "imagen/png"
+    },
+    {
+      "src": "imagen/logo.png",
+      "sizes": "512x512",
+      "type": "imagen/png"
+    }
+  ]
+}
